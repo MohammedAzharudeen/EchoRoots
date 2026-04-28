@@ -21,22 +21,23 @@ EchoRoots/
 │   └── seed/           # Dev seed data (Meghalaya test stories)
 ├── packages/
 │   └── shared/         # TypeScript types, constants, utils
-├── PRODUCT.md
-├── MVP.md
-├── ARCHITECTURE.md
-├── PROGRESS.md
-└── ROADMAP.md
+└── docs/
+    ├── PRODUCT.md
+    ├── MVP.md
+    ├── ARCHITECTURE.md
+    ├── PROGRESS.md
+    └── ROADMAP.md
 ```
 
 ## Key Docs
 
 | File | Purpose |
 |------|---------|
-| PRODUCT.md | Full product spec — all features, data model, business model |
-| MVP.md | Scoped MVP for hotel demo — what's in, what's out, success criteria |
-| ARCHITECTURE.md | Tech stack decisions, DB schema, API contracts |
-| PROGRESS.md | Live milestone tracker — update this as tasks complete |
-| ROADMAP.md | Phase 1 → Phase 2 → SaaS timeline |
+| docs/PRODUCT.md | Full product spec — all features, data model, business model |
+| docs/MVP.md | Scoped MVP for hotel demo — what's in, what's out, success criteria |
+| docs/ARCHITECTURE.md | Tech stack decisions, DB schema, API contracts |
+| docs/PROGRESS.md | Live milestone tracker — update this as tasks complete |
+| docs/ROADMAP.md | Phase 1 → Phase 2 → SaaS timeline |
 
 ## Commands
 
